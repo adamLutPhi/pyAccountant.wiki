@@ -71,9 +71,10 @@ At it Herbert would also take a sheet of paper, and write across it with similar
 
 which is coded in this way: 
 
+**code**
+
     # Adding a debt Account for Mr. Herbert
 
-**code**
 
     herbertDebt = DebitAccount("Herbert's Debt", 100)
 
