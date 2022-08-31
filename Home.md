@@ -1,6 +1,7 @@
 # Welcome to the pyAccountant wiki!
 ![alt text](https://www.historic-uk.com/wp-content/uploads/2017/05/life-of-charles-dickens.jpg)
-Credit: all image credits goes to [historic-Uk](https://www.historic-uk.com/CultureUK/Charles-Dickens/) 
+Credit: all image credits goes to [historic-Uk](https://www.historic-uk.com/CultureUK/Charles-Dickens/) , All Rights Preserved 
+
 ## Quick Tutorial 
 
 "I would then take **a sheet of paper** & write across the top of it *in a neat hand* the  **"Memorandum of pip's debts"**
@@ -16,6 +17,7 @@ Pip write's in his Memorandum book the following  👍
 **Comment:** an increase in pip's Debt, him owning a 100, belonging to the firm "Barnett's Inn", a lability account] (Account Payable, also A/c Payable)
 
 **code**
+
        pipDebt.debit(100)
        barnettInn.credit(100)
 
