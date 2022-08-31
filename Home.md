@@ -1,5 +1,6 @@
 # Welcome to the pyAccountant wiki!
-![alt text](https://www.historic-uk.com/wp-content/uploads/2017/05/life-of-charles-dickens.jpg)
+**A Breath from Mr. Charles Dickens**
+![charles Dickens](https://www.historic-uk.com/wp-content/uploads/2017/05/life-of-charles-dickens.jpg)
 Credit: all image credits goes to [historic-Uk](https://www.historic-uk.com/CultureUK/Charles-Dickens/) , All Rights Preserved 
 
 ## Quick Tutorial 
