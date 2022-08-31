@@ -1,7 +1,7 @@
 Welcome to the pyAccountant wiki!
 
-
-"I would then take a sheet of paper & write across the top of it *in a neat hand* the 
+"I would then take **a sheet of paper** & 
+write across the top of it *in a neat hand* the 
 **"Memorandum of pip's debts**
 With **Barnett's Inn** & date it very carefully 
 At it 
