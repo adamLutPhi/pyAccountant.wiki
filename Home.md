@@ -15,7 +15,7 @@ Comment: an increase in pip's Debt, longing ta plability account] (Account Payab
 Pip had to write down the entry above...
 
     At it Herbert would also take a sheet of paper, and write across it with similar formalities, 
-“Memorandum of Herbert's debts.”.
+    “Memorandum of Herbert's debts.”.
 
 
 # References 
