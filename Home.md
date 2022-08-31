@@ -1,8 +1,9 @@
 # Welcome to the pyAccountant wiki!
-
+![alt text](https://www.historic-uk.com/wp-content/uploads/2017/05/life-of-charles-dickens.jpg)
+Credit: all image credits goes to [historic-Uk](https://www.historic-uk.com/CultureUK/Charles-Dickens/) 
 ## Quick Tutorial 
 
-    "I would then take **a sheet of paper** & write across the top of it *in a neat hand* the  "Memorandum of pip's debts"
+"I would then take **a sheet of paper** & write across the top of it *in a neat hand* the  **"Memorandum of pip's debts"**
 With **Barnett's Inn** & date it very carefully 
 
 Pip write's in his Memorandum book the following  👍 
@@ -12,7 +13,7 @@ Pip write's in his Memorandum book the following  👍
 | ------------- |------ |------------- | --------- | 
 | Dr Pip's Debt |100 | cr **Barnett's Inn** | 100 |
 
-**Comment:** an increase in pip's Debt, him owning a 100, belonging to the firm "Barnett's Inn", a lability account] (Account Payable,also A/c Payable)
+**Comment:** an increase in pip's Debt, him owning a 100, belonging to the firm "Barnett's Inn", a lability account] (Account Payable, also A/c Payable)
 
 **code**
        pipDebt.debit(100)
@@ -80,4 +81,4 @@ To go to the next Tutorial head to [Transfer of Liability](Transfer of Liability
 
 # References 
 
-Great Expectations, Charles Dickens 
+Dickens, Charles. Great Expectations. Wordsworth Editions, 1992.
