@@ -53,10 +53,12 @@ pip pays off his amount, as follows:
 | Debit Account |Amount | Credit Account | Amount
 | ------------- |------ |------------- | --------- | 
 | Dr Barnett Inn's |100 | cr **pip's Debt ** | 100 |
+
 **Comment:** Mr. Pip paying off his debt, in full
 
 
 **code**
+
     pipDebt.credit(100)      # paying # account is closed for Mr. pip & amount has been paid, in full) 
     barnettInn.debit(100)    # closing account for Mr. Pip (account is closed for mr pip, on barnettInn's end)
 
@@ -72,6 +74,7 @@ which is coded in this way:
     # Adding a debt Account for Mr. Herbert
 
 **code**
+
     herbertDebt = DebitAccount("Herbert's Debt", 100)
 
     barnettInn = CreditAccount("Barnett's Inn", 100)
