@@ -77,7 +77,8 @@ pip pays off his amount, as follows:
     pipDebt.credit(100)      # paying # account is closed for Mr. pip & amount has been paid, in full) 
     barnettInn.debit(100)    # closing account for Mr. Pip (account is closed for mr pip, on barnettInn's end)
 
-## 3 Hurbert's Debt as a `BadDebt`
+
+## 3. Hurbert's Debt as a `BadDebt`
 
 At it Herbert would also take a sheet of paper, and write across it with similar formalities, 
 “Memorandum of Herbert's debts.”.
@@ -91,16 +92,11 @@ which is coded in this way:
 
 **code**
 
-    # Adding a debt Account for Mr. Herbert
+    # Initialize Accounts, by adding an Expense (debt Account), for Mr. Herbert
 
+    herbertDebt = AccountRecievable("Herbert's Debt","Herbert", 100)   [+100]
 
-    ~herbertDebt = DebitAccount("Herbert's Debt", 100)~
-
-    ~barnettInn = CreditAccount("Barnett's Inn", 100)~
-
-    #Initialize accounts, by  Adding a debt Account (Expense) for Mr. Herbert
-    herbertDebt = AccountRecievable("Herbert's Debt","Herbert", 100) #dr   [+100]
-    serviceRendered = RevenueAccount("Service Rendered", 100) #cr    [+100]
+    serviceRendered = RevenueAccount("Service Rendered", 100)   [+100]
 
     print("Comment: being payment on Service rendered, on Account ")
 
