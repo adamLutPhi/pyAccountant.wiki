@@ -85,7 +85,7 @@ At it Herbert would also take a sheet of paper, and write across it with similar
 
 | Debit Account |Amount | Credit Account | Amount
 | ------------- |------ |------------- | --------- | 
-| Dr Herbert's Debt |100 | cr **serviceRendered** | 100 |
+| Dr AccountRecievable [Herbert's Debt] |100 | cr **serviceRendered** | 100 |
 
 which is coded in this way: 
 
@@ -94,20 +94,20 @@ which is coded in this way:
     # Adding a debt Account for Mr. Herbert
 
 
-    herbertDebt = DebitAccount("Herbert's Debt", 100)
+    ~herbertDebt = DebitAccount("Herbert's Debt", 100)~
 
-    barnettInn = CreditAccount("Barnett's Inn", 100)
+    ~barnettInn = CreditAccount("Barnett's Inn", 100)~
 
     #Initialize accounts, by  Adding a debt Account (Expense) for Mr. Herbert
-    herbertDebt = AccountRecievable("Herbert's Debt","Herbert", 100) #   [+100]
-    serviceRendered = RevenueAccount("Service Rendered", 100) #creditAcc up by 100 [+100]
+    herbertDebt = AccountRecievable("Herbert's Debt","Herbert", 100) #dr   [+100]
+    serviceRendered = RevenueAccount("Service Rendered", 100) #cr    [+100]
 
     print("Comment: being payment on Service rendered, on Account ")
 
 the same formula, of incrementing an expense account, for Mr. Herbert, along with incrementing the Liability Account for `Barnett's Inn`
 Say, now, `Herbert`, pip's friend, couldn't pay off his Debt on time ,&  Pip had to step in, to help a friend of his, what would pip do?
 
-To go to the next Tutorial head to [Transfer of Liability](Transfer of Liability)
+In the next Tutorial, we go  into the [Transfer of Liability](Transfer of Liability)
 
 # References 
 
