@@ -85,7 +85,7 @@ At it Herbert would also take a sheet of paper, and write across it with similar
 
 | Debit Account |Amount | Credit Account | Amount
 | ------------- |------ |------------- | --------- | 
-| Dr AccountRecievable [Herbert's Debt] |100 | cr **serviceRendered** | 100 |
+| Dr AccountRecievable *(Herbert's Debt)* |100 | cr Service Rendered *(Revenue)* | 100 |
 
 which is coded in this way: 
 
