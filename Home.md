@@ -5,7 +5,7 @@ Credit: Copyright: all image credits goes to [Historic-Uk](https://www.historic-
 
 ## Quick Tutorial 
 
-# 1. An Account Receivable for `Pip`
+# 1. An Account Receivable for `Mr. Pip`
 
 "I would then take **a sheet of paper** & write across the top of it *in a neat hand* the  **"Memorandum of pip's debts"** "
 With **Barnett's Inn** & date it very carefully 
@@ -17,44 +17,48 @@ Pip write's in his Memorandum book the following  👍
 
 | Debit Account |Amount | Credit Account | Amount
 | ------------- |------ |------------- | --------- | 
-| Dr Account Receivable *(Pip)* |100 | cr Service Rendered *(Barnett Inn's)* | 100 |
+| Dr Account Receivable *(Pip)* |100 | Cr Service Rendered *(Barnett Inn's)* | 100 |
 
-**Comment:** Being Pip's Debt, written down,  of 100 shillings  owning 100 shillings, for Service Rendered by "Barnett Inn's"
+**Comment:** Being  writing down Pip's Debt, written down,  of owing 100 shillings, for Service Rendered by "Barnett Inn's
+
 
 **Note:** `serviceRendered` is an additional `Capital` for `barnettInn`
 
 **code**
-       # this transaction awaiting  implementation of static debit, credit functions
-       ~pipDebt.debit(100)~ Reason :   still early (a bit )
-       ~serviceRendered.credit(100)~ 
 
-       # the following works
-       pipDebt = AccountReceivable("Pip's Debt","Pip", 100) [+100] (to Balance Sheet) [Dr ]
-       serviceRendered = RevenueAccount("Service Rendered",100)  [+100] (to SOCI report ) [Cr]
+       # the following is Acceptable
 
-       print("Being writing Mr. pip's Debt, for service Rendered, by 100 Shillings")
+       pipDebt = AccountReceivable("Pip's Debt","Pip", 100) 
 
+       serviceRendered = RevenueAccount("Service Rendered",100)
+
+
+**Comment:** Being Service Rendered for Mr. `Pip` for 100 Shillings
+
+# 2 `Mr.Pip` pays by cash
+
+mr `Pip` returns the debt by cash 
 Barnett Inn's Write down the above, twice, in 2 books:
 (1) Accounts Receivable [Debit Account book]
 (2) Service Rendered [Credit Account book]
 
-so does Pip, he had to write down the entry above, in his books, as well  
+So does Pip,  he had to write down the entry above ( but in the `Reverse Order`) in his books
 
 - Pip's Debt is an expense for him i.e. he has to pay for it  ( in exchange of service rendered i.e. the liquor at 
 Barnett's Inn), as the conservation law of energy states: something like "life adds & subtracts, whatever happens, it seems it's back to the middle, were all things fall down" 
 
-Meanwhile, Barnett's Inn is the Account Payable'
+- Meanwhile, Barnett's Inn is the Account Payable'
 it is a liability on pip, it surely is , thus it's a Liability Account 
-(Liability is an account of burden on the account owner, that sooner pr later pip has to pay back 
- )
-timing: it's a good time to mention that **there are 2 types of a Liability** : 
+(Liability is an account of burden on the account owner, that sooner pr later pip has to pay back )
+
+**Timing:** it's a good time to mention **there are 2 types of a Liability** : 
     
     **Short-Term:** within 1 year (this account belongs to, as it's of a `small sum`(i.e. for only paying off few beers )
     **Long-Term Liability:** returnable  with a period of more than 1 year 
     
     Liabilities normally come along with a `fee` (for carrying the liability)
 
-It can be nicely coded like this: 
+It can be *elegantly* coded like this: 
 
 **code**
 
@@ -67,11 +71,11 @@ It can be nicely coded like this:
 
 Pip can remove his debt, by paying it back, in full, to `barnettInn`, say for the **same starting amount, 100** 
 
-pip pays off his amount, as follows: 
+Pip pays off his amount, as follows: 
 
 | Debit Account |Amount | Credit Account | Amount
 | ------------- |------ |------------- | --------- | 
-| Dr Barnett Inn's |100 | cr **pip's Debt ** | 100 |
+| Dr cash *(`Mr. Pip`)* |100 | Cr **pip's Debt ** | 100 |
 
 **Comment:** Mr. Pip paying off his debt, in full
 
