@@ -1,23 +1,27 @@
 # Welcome to the pyAccountant wiki!
 **A Breath from Mr. Charles Dickens**
 ![Charles Dickens](https://www.historic-uk.com/wp-content/uploads/2017/05/life-of-charles-dickens.jpg)
-Credit: CopyRight: all image credits goes to [Historic-Uk](https://www.historic-uk.com/CultureUK/Charles-Dickens/) , All Rights Reserved 
+Credit: Copyright: all image credits goes to [Historic-Uk](https://www.historic-uk.com/CultureUK/Charles-Dickens/), All Rights Reserved 
 
 ## Quick Tutorial 
 
-"I would then take **a sheet of paper** & write across the top of it *in a neat hand* the  **"Memorandum of pip's debts"**
+# 1. An Account Receivable for `Pip`
+
+"I would then take **a sheet of paper** & write across the top of it *in a neat hand* the  **"Memorandum of pip's debts"** "
 With **Barnett's Inn** & date it very carefully 
 
-**Note:** in this Demo, Assume the role of Proprietor `Barnett Inn's` is Assumed 
+**Note:** in this Demo, Assume the role of **Proprietor** `Barnett Inn's` is Assumed 
 
 Pip write's in his Memorandum book the following  👍 
 
 
 | Debit Account |Amount | Credit Account | Amount
 | ------------- |------ |------------- | --------- | 
-| Dr Pip's Debt |100 | cr **serviceRendered** | 100 |
+| Dr Account Receivable *(Pip)* |100 | cr Service Rendered *(Barnett Inn's)* | 100 |
 
-**Comment:** an increase in pip's Debt, owning a 100 shillings, to "Barnett Inn's", as `serviceRendered` a `Revenue` to their capital 
+**Comment:** Being Pip's Debt, written down,  of 100 shillings  owning 100 shillings, for Service Rendered by "Barnett Inn's"
+
+**Note:** `serviceRendered` is an additional `Capital` for `barnettInn`
 
 **code**
        # this transaction awaiting  implementation of static debit, credit functions
